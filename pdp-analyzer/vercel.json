@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "pages/api/analyze.ts": {
+      "maxDuration": 300
+    }
+  },
+  "regions": ["iad1"]
+}
